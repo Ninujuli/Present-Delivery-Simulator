@@ -116,10 +116,11 @@ Material:
     - _SrcBlendAlpha: 1
     - _Surface: 1
     - _WorkflowMode: 1
+    - _XRMotionVectorsPass: 1
     - _ZWrite: 0
     m_Colors:
-    - _BaseColor: {r: 0.6495194, g: 0.7392689, b: 0.7735849, a: 0.11764706}
-    - _Color: {r: 0.6495194, g: 0.7392689, b: 0.7735849, a: 0.11764706}
+    - _BaseColor: {r: 0.8224902, g: 0.91903836, b: 0.9528302, a: 0.36862746}
+    - _Color: {r: 0.8224902, g: 0.91903836, b: 0.95283014, a: 0.36862746}
     - _EmissionColor: {r: 0, g: 0, b: 0, a: 1}
     - _SpecColor: {r: 0.19999996, g: 0.19999996, b: 0.19999996, a: 1}
   m_BuildTextureStacks: []

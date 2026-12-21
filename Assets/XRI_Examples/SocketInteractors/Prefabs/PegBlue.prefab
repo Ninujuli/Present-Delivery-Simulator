@@ -12,21 +12,25 @@ PrefabInstance:
       propertyPath: m_Mesh
       value: 
       objectReference: {fileID: -458626150662639307, guid: 2300b5457da4225468aac7532c591cc0, type: 3}
+    - target: {fileID: 539960601286703346, guid: 69a16b1de2ede7f49a955c5aef7915d5, type: 3}
+      propertyPath: m_UseDynamicAttach
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 956996389741139465, guid: 69a16b1de2ede7f49a955c5aef7915d5, type: 3}
       propertyPath: m_RootOrder
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 956996389741139465, guid: 69a16b1de2ede7f49a955c5aef7915d5, type: 3}
       propertyPath: m_LocalScale.x
-      value: 15
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 956996389741139465, guid: 69a16b1de2ede7f49a955c5aef7915d5, type: 3}
       propertyPath: m_LocalScale.y
-      value: 15
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 956996389741139465, guid: 69a16b1de2ede7f49a955c5aef7915d5, type: 3}
       propertyPath: m_LocalScale.z
-      value: 15
+      value: 8
       objectReference: {fileID: 0}
     - target: {fileID: 956996389741139465, guid: 69a16b1de2ede7f49a955c5aef7915d5, type: 3}
       propertyPath: m_LocalPosition.x
