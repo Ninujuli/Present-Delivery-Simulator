@@ -262,12 +262,12 @@ public class PedidoManager : MonoBehaviour
         while (colores.Length > 1 && nuevo == pedidoActual);
 
         pedidoActual = nuevo;
-        textoPedido.text = "Pon 3 cubos: " + pedidoActual.nombre;
+        textoPedido.text = "Collect 3 toys: " + pedidoActual.nombre;
         muestraColor.color = pedidoActual.color;
     }
 
     void ActualizarContador()
     {
-        textoContador.text = "Completados: " + contador;
+        textoContador.text = "Orders completed: " + contador;
     }
 }
