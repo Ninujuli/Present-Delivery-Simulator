@@ -67,5 +67,26 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 8775789279926940605, guid: 69a16b1de2ede7f49a955c5aef7915d5, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 6591741431262156785}
   m_SourcePrefab: {fileID: 100100000, guid: 69a16b1de2ede7f49a955c5aef7915d5, type: 3}
+--- !u!1 &1750047728675473830 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 8775789279926940605, guid: 69a16b1de2ede7f49a955c5aef7915d5, type: 3}
+  m_PrefabInstance: {fileID: 7025816601577896475}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &6591741431262156785
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1750047728675473830}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 52557e9c3764de14da8d53b1bf9fb4a2, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: '::'
+  nombreColor: Violet
