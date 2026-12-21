@@ -1,61 +1,61 @@
-# XR Interaction Toolkit Examples - Version 3.4.0
+# Present_Delivery_Simulator
 
-## Introduction
+A fun virtual reality app where you become an elf who must collect the toys listed on each child’s wish list and place them inside the box to be sent to Santa’s sleigh as presents. It’s a cozy Christmas-themed game that both kids and adults can enjoy this holiday season. Make sure to place the right toys, or they’ll fly out!
 
-This project provides examples that use Unity's [XR Interaction Toolkit](https://docs.unity3d.com/Manual/com.unity.xr.interaction.toolkit.html) (XRI) to demonstrate its functionality with example assets and behaviors.
-The intention of this project is to provide a means for getting started with the features in the XR Interaction Toolkit package.
+Currently, the development phase for the base of the project has been completed.
 
-> Note: If you are looking for the original XRI Examples project, that has been archived into two separate branches [Classic 1.0](https://github.com/Unity-Technologies/XR-Interaction-Toolkit-Examples/tree/1.0/classic) and [Classic 2.2](https://github.com/Unity-Technologies/XR-Interaction-Toolkit-Examples/tree/classic/2.2). Both of these branches still have both the `AR` and `VR` projects available.
+Made by newbie Unity developers based on the XR-Interaction-Toolkit GitHub repository.
 
-## Getting started
+## Installation
 
-### Requirements
-The current version of the XRI Examples is compatible with the following versions of the Unity Editor:
+This app is compatible with Android and Meta Quest 3 devices. 
+  
+  1 - Click on the latest release and download it on your PC.
+  
+  2 - Connect your Meta Quest 3 via USB-C cable to your PC and open the Meta Quest Developer Hub app.
+  
+  3 - When the Quest is connected to the PC, go to the Meta Quest Developer Hub app and in the _Device_ section, select _Add Build_ and click on the _.apk_ you just installed.
 
-* 6000.3
+  4 - Now go to the HMD and go to _Link_. Inside this space you will find the installed app (or you can launch it via de PC app).
 
-### Downloading the project
+  5 - Enjoy!
 
-1. Clone or download this repository to a workspace on your drive
-    1. Click the **⤓ Code** button on this page to get the URL to clone with Git or click **Download ZIP** to get a copy of this repository that you can extract
-1. Open a project in Unity
-    1. Download, install, and run [Unity Hub](https://unity3d.com/get-unity/download)
-    1. In the **Installs** tab, select **Locate** or **Add** to find or install Unity 6000.3 LTS or later. Include the **Windows Build Support (IL2CPP)** module if building for PC, and the **Android Build Support** if building for Android (for example, Meta Quest).
-    1. In the **Projects** tab, click **Add**
-    1. Browse to folder where you downloaded a copy of this repository and click **Select Folder**
-    1. Verify the project has been added as **XR-Interaction-Toolkit-Examples**, and click on it to open the project
+## Usage
 
-## General setup
+Before opening the app, the user should have a considerable space size since it is more immersive if played with real-life displacement. Then, the user can start playing by doing the following actions: 
 
-The main example scene is located at `Assets/XRI_Examples/Scenes/XRI_Examples_Main`. This example scene is laid out as a ring with different stations along it. The first examples you will encounter are the simplest use-cases of XRI features. Behind each example is a doorway leading to advanced uses of each feature.
+Move around the area using the joystick on the left controller, and pick up the toys by aiming the controller at them from a moderate distance and holding down either trigger on the controllers. You can also rotate the camera to fixed angles using the right joystick.
 
-Use the simple examples when you need objects you can copy-and-paste, while leveraging the advanced examples when needing to achieve complex outcomes.
+Place the toys requested on the screen into the large box with three slots; you can toss them a short distance or place them carefully.
 
-The **XR Origin** is located within the **Complete Set Up** prefab. This prefab contains everything needed for a fully functional user interaction with XRI. This includes the components needed for general input, interaction, and UI interaction.
+Push the lever with the trigger to send the toys to Santa. Then a new list of toys to collect will appear!
 
-Scripts, assets, and prefabs related to each feature or use case are located in the associated folder in `Assets/XRI_Examples`.
+## Contributing
 
-The following stations are available in the XRI Examples:
+1. Fork it!
+2. Create your feature branch: `git checkout -b my-new-feature`
+3. Commit your changes: `git commit -am 'Add some feature'`
+4. Push to the branch: `git push origin my-new-feature`
+5. Submit a pull request :D
 
-* [Station 1: Locomotion Setup](Documentation/LocomotionSetup.md) - Overview of the built-in locomotion options and how to configure them.
-* [Station 2: Grab Interactables](Documentation/GrabInteractables.md) - Basic object manipulation.
-* [Station 3: Activate Interactables](Documentation/ActivateInteractables.md) - Manipulation of objects that can be triggered by the user.
-* [Station 4: Socket Interactors](Documentation/SocketInteractors.md) - Manipulation of objects that can snap to specific positions.
-* [Station 5: Gaze Interaction](Documentation/Gaze.md) - Leverage the eye-tracked or head-based gaze interactor to add assistive interaction.
-* [Station 6: Focus Interaction](Documentation/Focus.md) - Interaction with focused objects.
-* [Station 7: 2D UI](Documentation/UI-2D.md) - Creation and interaction with [world space](https://docs.unity3d.com/Packages/com.unity.ugui@1.0/manual/UICanvas.html#world-space) 2D UI.
-* [Station 8: 3D UI](Documentation/UI-3D.md) - Creation and interaction with 3D constrained controls.
-* [Station 9: Physics Interactables](Documentation/PhysicsInteractables.md) - Best practices for combining physics and XR input.
-* [Station 10: Climb Interactables](Documentation/ClimbInteractables.md) - Interaction with objects that allow for climbing.
+## History
 
-For a list of new features and deprecations, see [XRI Examples Changelog](CHANGELOG.md).
+It all started with exploring the features of the XR-Interaction-Toolkit GitHub repository and forked it to use as a base for some of our mechanics, such as its Locomotion Setup for the lever or Grab Interactables and Socket Interactors for grabbing and placing the toys.
 
-For an overview of how the [Input System](https://docs.unity3d.com/Manual/com.unity.inputsystem.html) is used in this example, see [Input](Documentation/Input.md).
+Then, we adjusted these mechanics considering the narrative of our game, such as the relation between the lever and the accepting or denying of the toys on each box. We also added particle systems representing snow to give more character to the environment, which the user can see through the window, as well as a winter-themathized skydome.
 
-## Sharing feedback
+These are some of the features that we've implemented on this base setup, but there is much more we have in consideration for the final release.
 
-The [XR Interaction Toolkit and Input forum](https://forum.unity.com/forums/xr-interaction-toolkit-and-input.519/) is the best place to open discussions and ask questions. Please use the [public roadmap](https://portal.productboard.com/brs5gbymuktquzeomnargn2u) to submit feature requests. If you encounter a bug, please use the Unity Bug Reporter in the Unity Editor, accessible via **Help &gt; Report a Bug**. Include “XR Interaction Toolkit” in the title to help our team triage things appropriately!
+## Credits
 
-## Contributions and pull requests
+An application created by Noa Cabeza, Júlia Cornejo, Martina Sarrias and Stephanie Wisnar.
 
-We are not accepting pull requests at this time.
+## License
+
+MIT License
+
+Copyright (c) 2026 nnncape 
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
